@@ -1,16 +1,73 @@
-# React + Vite
+# Random Jokes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React + Vite app that shows random jokes. This project is a lightweight starter built with Vite, React, and a simple ESLint setup.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Fetch and display random jokes (UI-ready)
+- Fast development with Vite HMR
+- Minimal, easy-to-extend React structure
 
-## React Compiler
+## Getting started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Requirements: Node.js 16+ and npm (or yarn/pnpm).
 
-## Expanding the ESLint configuration
+Install dependencies:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+```
+
+Run the dev server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Project structure
+
+- public/ — static assets
+- src/ — source files
+	- App.jsx — main app component
+	- main.jsx — app entry
+	- App.css — styles
+- index.html — app HTML template
+- package.json — scripts & dependencies
+- vite.config.js — Vite configuration
+- eslint.config.js — linting rules
+
+## Scripts
+
+- `npm run dev` — start dev server
+- `npm run build` — build for production
+- `npm run preview` — preview production build
+
+## Contributing
+
+Contributions are welcome. Open an issue or send a PR with small, focused changes.
+
+---
+## Author
+
+`Ankit kumar singh`
+
+---
+
+## License
+
+This project is available under the MIT License.
+
+
+
